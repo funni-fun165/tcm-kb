@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+__pycache__/
+.检索索引.sqlite
