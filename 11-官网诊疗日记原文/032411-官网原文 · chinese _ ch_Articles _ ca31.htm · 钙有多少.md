@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / ca31.htm · 钙有多少
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 钙有多少
 钙有多少？ 240c.c.牛奶=10杯豆浆

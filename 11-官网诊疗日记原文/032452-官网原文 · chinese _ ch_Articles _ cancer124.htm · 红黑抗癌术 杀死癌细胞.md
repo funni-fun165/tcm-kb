@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer124.htm · 红黑抗癌术 杀死癌细胞
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 红黑抗癌术 杀死癌细胞
 红黑抗癌术 杀死癌细胞

@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / abuseanti2.htm · 2002.07.06 中国时报
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 2002.07.06 中国时报
 外科手术 严重误投抗生素

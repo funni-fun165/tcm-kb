@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / bonedis28.htm · 瘦骨麻豆 年轻就瘦坏了骨质
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 瘦骨麻豆 年轻就瘦坏了骨质
 瘦骨麻豆 年轻就瘦坏了骨质

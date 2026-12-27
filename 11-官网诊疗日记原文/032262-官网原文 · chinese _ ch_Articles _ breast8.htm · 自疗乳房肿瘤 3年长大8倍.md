@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breast8.htm · 自疗乳房肿瘤 3年长大8倍
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 自疗乳房肿瘤 3年长大8倍
 自疗乳房肿瘤 3年长大8倍

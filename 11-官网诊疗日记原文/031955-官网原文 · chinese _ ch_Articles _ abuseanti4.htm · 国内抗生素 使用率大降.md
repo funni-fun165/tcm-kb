@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / abuseanti4.htm · 国内抗生素 使用率大降
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 国内抗生素 使用率大降
 【联合新闻网 记者许峻彬／台北报导】

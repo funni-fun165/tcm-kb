@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / ap1.htm · 新增网页1
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 新增网页1
 针的有用! 针灸能淡疤痕

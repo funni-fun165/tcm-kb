@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / bonedis5.htm · 罕见！ 男童眼眶骨头被吞噬 病因无解
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 罕见！ 男童眼眶骨头被吞噬 病因无解
 【TVBS新闻 吴昭君 黄尧铭】

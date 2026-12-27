@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / bonedis48.htm · 保养老年骨骼用喝的更快速方便
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 保养老年骨骼用喝的更快速方便
 保养老年骨骼用喝的更快速方便 http://tw.news.yahoo.com/article/url/d/a/091013/91/1sv7e.html

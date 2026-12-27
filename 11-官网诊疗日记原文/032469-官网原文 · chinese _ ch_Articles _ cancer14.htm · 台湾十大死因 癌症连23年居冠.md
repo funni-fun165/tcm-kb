@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer14.htm · 台湾十大死因 癌症连23年居冠
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 台湾十大死因 癌症连23年居冠
 【TVBS新闻 】

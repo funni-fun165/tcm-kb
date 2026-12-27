@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / ca22.htm · 夜间小腿抽筋
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 夜间小腿抽筋
 夜间小腿抽筋

@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / bone8.htm · 葡萄糖胺治骨松
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 葡萄糖胺治骨松
 葡萄糖胺治骨松？观念错很大

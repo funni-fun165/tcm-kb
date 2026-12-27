@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan68.htm · 乳癌发生率上升 筛检率不到2成
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 乳癌发生率上升 筛检率不到2成
 乳癌发生率上升 筛检率不到2成

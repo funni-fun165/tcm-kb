@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / ca20.htm · 美研究
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 美研究
 美研究：额外补充硒 无益预防摄护腺癌

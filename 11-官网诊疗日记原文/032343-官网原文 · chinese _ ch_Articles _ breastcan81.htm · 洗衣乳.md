@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan81.htm · 洗衣乳
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 洗衣乳
 洗衣乳「加倍」恐怖 常用增乳癌风险

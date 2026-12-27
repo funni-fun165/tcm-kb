@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / abresi.htm · 抗生素公敌AB菌 肆虐全台医学中心
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 抗生素公敌AB菌 肆虐全台医学中心
 【民视 】

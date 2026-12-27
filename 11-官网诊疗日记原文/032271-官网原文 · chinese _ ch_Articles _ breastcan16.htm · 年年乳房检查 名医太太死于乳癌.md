@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan16.htm · 年年乳房检查 名医太太死于乳癌
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 年年乳房检查 名医太太死于乳癌
 年年乳房检查

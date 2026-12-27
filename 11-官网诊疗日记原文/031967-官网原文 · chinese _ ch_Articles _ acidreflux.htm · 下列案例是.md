@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / acidreflux.htm · 下列案例是
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 下列案例是
 下列案例是(08/24/2006来诊病人，白人，女性，45岁)

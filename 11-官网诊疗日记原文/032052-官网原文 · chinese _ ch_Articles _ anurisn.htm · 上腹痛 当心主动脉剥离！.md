@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / anurisn.htm · 上腹痛 当心主动脉剥离！
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 上腹痛 当心主动脉剥离！
 【联合新闻网 记者沈尚良／报导】

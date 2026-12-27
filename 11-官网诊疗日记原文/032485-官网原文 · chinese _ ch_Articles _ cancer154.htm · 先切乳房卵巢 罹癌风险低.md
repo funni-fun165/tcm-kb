@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer154.htm · 先切乳房卵巢 罹癌风险低
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 先切乳房卵巢 罹癌风险低
 先切乳房卵巢 罹癌风险低

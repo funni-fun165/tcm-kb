@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcheck.htm · 中时电子报_阅报区
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 中时电子报_阅报区
 2002.02.23

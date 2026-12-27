@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / acupunc3.htm · 针灸 减缓更年期热潮红严重度
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 针灸 减缓更年期热潮红严重度
 针灸 减缓更年期热潮红严重度

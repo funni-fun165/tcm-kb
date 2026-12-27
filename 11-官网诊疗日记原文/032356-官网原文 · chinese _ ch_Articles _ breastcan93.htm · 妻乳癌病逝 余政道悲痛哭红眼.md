@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan93.htm · 妻乳癌病逝 余政道悲痛哭红眼
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 妻乳癌病逝 余政道悲痛哭红眼
 妻乳癌病逝 余政道悲痛哭红眼

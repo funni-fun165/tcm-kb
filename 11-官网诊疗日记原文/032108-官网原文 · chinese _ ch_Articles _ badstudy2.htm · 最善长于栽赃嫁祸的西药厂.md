@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / badstudy2.htm · 最善长于栽赃嫁祸的西药厂
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 最善长于栽赃嫁祸的西药厂
 最善长于栽赃嫁祸的西药厂

@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer122.htm · 饭后腹胀
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 饭后腹胀
 饭后腹胀、呕吐 查出小肠腺癌

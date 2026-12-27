@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan40.htm · 夏学曼走了
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 夏学曼走了
 夏学曼走了！ 抗癌近10年 睡梦中辞世 得年42岁

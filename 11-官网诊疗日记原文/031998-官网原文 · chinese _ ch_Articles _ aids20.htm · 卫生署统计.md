@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / aids20.htm · 卫生署统计
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 卫生署统计
 国内爱滋患者 近4成是毒虫【联合新闻网

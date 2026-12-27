@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / brecancer1.htm · 国人十大癌症 乳癌口腔癌 死亡率飙升
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 国人十大癌症 乳癌口腔癌 死亡率飙升
 吴慧芬／台北报导

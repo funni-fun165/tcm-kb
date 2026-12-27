@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / baddoctor1.htm · 庸医名册区
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 庸医名册区
 错误医疗观念人员名册区(2008年09月29日开始)

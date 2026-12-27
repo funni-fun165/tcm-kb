@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer106.htm · 央视
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 央视
 央视「国脸」主播罗京病逝 得年48

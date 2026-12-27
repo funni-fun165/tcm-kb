@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / 0102-0112.htm · 河南省
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 河南省
 河南省

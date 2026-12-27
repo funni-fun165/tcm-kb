@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / braintumor1.htm · 好朋友要来不来 原来是脑瘤惹祸
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 好朋友要来不来 原来是脑瘤惹祸
 【中广新闻网 】

@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / acudvd1.htm · 已经购买针灸DVD者请注意
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 已经购买针灸DVD者请注意
 针灸书籍不额外卖，只附赠于购买针灸DVD者，特此声明。

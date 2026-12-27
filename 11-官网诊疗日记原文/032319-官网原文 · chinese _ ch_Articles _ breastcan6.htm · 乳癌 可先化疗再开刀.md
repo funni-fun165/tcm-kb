@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan6.htm · 乳癌 可先化疗再开刀
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 乳癌 可先化疗再开刀
 【联合新闻网 记者陈家杰/台北报导】

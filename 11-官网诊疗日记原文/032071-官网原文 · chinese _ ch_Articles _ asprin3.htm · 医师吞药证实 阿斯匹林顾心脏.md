@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / asprin3.htm · 医师吞药证实 阿斯匹林顾心脏
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 医师吞药证实 阿斯匹林顾心脏
 【中时电子报 】

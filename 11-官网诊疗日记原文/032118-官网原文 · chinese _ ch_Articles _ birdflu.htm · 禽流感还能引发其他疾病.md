@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / birdflu.htm · 禽流感还能引发其他疾病
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 禽流感还能引发其他疾病
 【中广新闻网 】

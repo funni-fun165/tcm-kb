@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan38.htm · 没乳癌基因宝宝 英国将诞生
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 没乳癌基因宝宝 英国将诞生
 没乳癌基因宝宝 英国将诞生！

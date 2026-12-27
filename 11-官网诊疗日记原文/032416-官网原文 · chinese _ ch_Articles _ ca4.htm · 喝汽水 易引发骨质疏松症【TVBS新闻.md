@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / ca4.htm · 喝汽水 易引发骨质疏松症【TVBS新闻
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 喝汽水 易引发骨质疏松症【TVBS新闻
 】

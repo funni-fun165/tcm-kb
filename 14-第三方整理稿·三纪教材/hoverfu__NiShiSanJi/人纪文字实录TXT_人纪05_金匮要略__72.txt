@@ -1,0 +1,3 @@
+<!-- id: 36205 | repo: hoverfu/NiShiSanJi | path: 人纪文字实录TXT/人纪05_金匮要略.txt | source: GitHub hoverfu/NiShiSanJi · 人纪文字实录TXT/人纪05_金匮要略.txt | chars: 1 | typ: 第三方整理稿·三纪教材 -->
+<!-- 第三方整理稿，is_nihaixia=false，非倪海厦原创 -->
+1

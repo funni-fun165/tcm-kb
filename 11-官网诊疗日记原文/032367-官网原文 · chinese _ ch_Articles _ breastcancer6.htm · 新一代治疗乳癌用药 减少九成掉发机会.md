@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcancer6.htm · 新一代治疗乳癌用药 减少九成掉发机会
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 新一代治疗乳癌用药 减少九成掉发机会
 【中央社 记者陈惠珍台北二十三日电】

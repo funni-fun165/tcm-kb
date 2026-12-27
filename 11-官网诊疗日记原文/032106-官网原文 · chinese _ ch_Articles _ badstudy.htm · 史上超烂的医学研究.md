@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / badstudy.htm · 史上超烂的医学研究
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 史上超烂的医学研究
 史上超烂的医学研究(就是蠢很大的研究)

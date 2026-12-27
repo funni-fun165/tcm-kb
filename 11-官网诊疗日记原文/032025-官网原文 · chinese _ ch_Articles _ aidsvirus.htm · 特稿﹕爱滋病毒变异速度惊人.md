@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / aidsvirus.htm · 特稿﹕爱滋病毒变异速度惊人
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 特稿﹕爱滋病毒变异速度惊人
 特稿﹕爱滋病毒变异速度惊人

@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / band4.htm · 圣诞节的舞会
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 圣诞节的舞会
 2008年底的圣诞节舞会

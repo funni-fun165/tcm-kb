@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / allerge1.htm · 养狗减少儿童过敏 养猫正相反
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 养狗减少儿童过敏 养猫正相反
 养狗减少儿童过敏 养猫正相反

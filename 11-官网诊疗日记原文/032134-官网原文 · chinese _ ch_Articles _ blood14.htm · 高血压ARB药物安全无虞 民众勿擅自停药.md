@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / blood14.htm · 高血压ARB药物安全无虞 民众勿擅自停药
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 高血压ARB药物安全无虞 民众勿擅自停药
 高血压ARB药物安全无虞

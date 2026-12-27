@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / badhospital1.htm · 台大医院
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 台大医院
 台大医院、癌症医院确定分家

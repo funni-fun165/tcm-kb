@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / blood19.htm · 月经血崩 连3个月急输血
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 月经血崩 连3个月急输血
 月经血崩 连3个月急输血

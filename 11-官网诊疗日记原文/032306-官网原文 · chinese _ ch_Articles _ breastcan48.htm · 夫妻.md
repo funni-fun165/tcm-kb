@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan48.htm · 夫妻
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 夫妻
 夫妻「性」福 有助老婆防治乳癌

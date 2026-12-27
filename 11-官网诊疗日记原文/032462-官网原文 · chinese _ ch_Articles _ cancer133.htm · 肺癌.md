@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / cancer133.htm · 肺癌
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 肺癌
 肺癌「悄悄」上身 定检很重要

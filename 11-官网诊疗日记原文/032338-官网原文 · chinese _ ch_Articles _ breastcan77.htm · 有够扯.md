@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcan77.htm · 有够扯
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 有够扯
 有够扯！台大妇医 2年验不出乳癌

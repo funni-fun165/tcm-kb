@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / aids34.htm · 南韩研究
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 南韩研究
 南韩研究：爱滋病患仅服红参存活20年

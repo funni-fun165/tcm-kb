@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / breastcancer.htm · 乳癌的防治与治疗
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 乳癌的防治与治疗
 乳癌的防治与治疗

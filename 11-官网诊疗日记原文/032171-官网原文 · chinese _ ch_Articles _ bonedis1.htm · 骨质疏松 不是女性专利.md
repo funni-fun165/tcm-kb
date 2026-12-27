@@ -1,7 +1,6 @@
 # 官网原文 · chinese / ch_Articles / bonedis1.htm · 骨质疏松 不是女性专利
 
 > 来源：GitHub wanghao28/nihaixia（倪海厦官网存档）
-> 倪海厦亲笔诊疗日记（汉唐中医官网存档，繁体原文已转简体）。
 
 骨质疏松 不是女性专利
 【联合新闻网 戴安玮】
